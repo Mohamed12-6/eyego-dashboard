@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Eyego Dashboard
 
-## Getting Started
+A **responsive dashboard** built using **Next.js**, **React**, **Tailwind CSS**, and **Redux Toolkit** — developed as part of the Eyego Frontend Internship Technical Task.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🧠 Overview
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+This project is a responsive **Admin Dashboard** that allows a user to log in (mock authentication), visualize team data in both **table** and **chart** views, and export the table data to **PDF** or **Excel** formats.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Everything is state-managed via **Redux Toolkit**, styled using **Tailwind CSS**, and fully dockerized for deployment.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧩 Features
 
-To learn more about Next.js, take a look at the following resources:
+✅ **Authentication (Mocked)**  
+- Login with email and password (no real backend, stored in Redux).  
+- Logout system that updates navbar dynamically.  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+✅ **Dashboard Layout**  
+- Sidebar navigation.  
+- Top Navbar with dynamic login/logout button.  
+- Responsive 2-column grid (Charts + DataTable).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+✅ **Data Table**  
+- Displays mock team members data.  
+- Supports filtering, sorting, and pagination (extendable).  
+- **Export to Excel (XLSX)** using `xlsx` package.  
+- **Export to PDF** using `jsPDF` + `html2canvas`.
 
-## Deploy on Vercel
+✅ **Charts**  
+- Interactive **Bar Chart** built with `recharts`.  
+- Shows data summary by role (from Redux state).
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+✅ **State Management**  
+- Redux Toolkit slices for `auth` and `data`.  
+- Global state accessible across all pages.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+✅ **Responsive Design**  
+- Optimized for mobile and desktop using Tailwind breakpoints.
+
+✅ **Dockerized Deployment**  
+- Multi-stage Dockerfile for efficient build and production run.  
+- Lightweight image (~200MB).  
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|-------------|
+| Frontend | React + Next.js |
+| State Management | Redux Toolkit |
+| Styling | Tailwind CSS |
+| Charts | Recharts |
+| Data Export | jsPDF + html2canvas + xlsx |
+| Deployment | Docker |
+
+---
+
+## 📁 Project Structure
